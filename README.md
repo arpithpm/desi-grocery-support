@@ -1,4 +1,4 @@
-# Desi grocery comparison support site
+# SharmajiStores support site
 
 Public support and privacy pages for the iPhone app.
 
